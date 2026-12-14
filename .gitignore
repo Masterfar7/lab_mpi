@@ -1,0 +1,5 @@
+/matrix
+/nbody
+/test*.csv
+/trajectory.csv
+__pycache__/
